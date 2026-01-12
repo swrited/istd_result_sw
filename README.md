@@ -34,9 +34,11 @@ experiment_results/
 │   ├── training_curves.png      # 训练曲线图
 │   ├── best_model.pth           # 最佳模型权重
 │   ├── training.log             # 完整训练日志
-│   └── metrics.txt              # 性能指标摘要
+│   ├── metrics.txt              # 性能指标摘要
+│   └── VISUALIZATION_README.md  # 可视化说明文档
 ├── visualizations/
-│   └── DNANet/                  # DNANet 可视化结果（原图-GT-预测对比）
+│   ├── DNANet/                  # DNANet 可视化结果（原图-GT-预测对比）
+│   └── ACM/                     # ACM 可视化结果（50张样本）
 ├── TRAINING_COMPARISON.md       # 详细对比分析
 └── README.md                    # 本文件
 
