@@ -1,0 +1,17 @@
+# 大文件 - 模型权重
+*.pth
+*.pth.tar
+*.pt
+
+# 日志文件（太大）
+*.log
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 临时文件
+*.tmp
+*.swp
+.DS_Store

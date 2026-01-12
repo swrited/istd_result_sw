@@ -1,0 +1,23 @@
+ACM Performance Metrics on NUDT-SIRST
+=====================================
+
+Training Configuration:
+- Epochs: 1500
+- Batch Size: 64
+- Learning Rate: 0.001
+- Optimizer: Adam
+- Backbone: ResNet-18 with ACM modules
+
+Performance:
+- Best IoU: 0.6748 (67.48%)
+- Best F1: 0.7942 (79.42%)
+- Best Epoch: 34
+- Final IoU: 0.6620 (66.20%)
+- Final Train Loss: 0.0966
+- Final Val Loss: 0.1082
+
+Model Info:
+- Architecture: ResNet-18 + ACM (Asymmetric Contextual Modulation)
+- Input Size: 256x256
+- Output: Binary segmentation mask
+- Note: Fast convergence but early overfitting

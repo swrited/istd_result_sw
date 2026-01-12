@@ -1,0 +1,23 @@
+DNANet Performance Metrics on NUDT-SIRST
+========================================
+
+Training Configuration:
+- Epochs: 1500
+- Batch Size: 32
+- Learning Rate: 0.05
+- Optimizer: Adam
+- Scheduler: CosineAnnealingLR
+- Backbone: ResNet-18
+- Deep Supervision: True
+
+Performance:
+- Best mIoU: 0.8627 (86.27%)
+- Best Epoch: 1172
+- Final mIoU: 0.8463 (84.63%)
+- Final Train Loss: 0.2040
+- Final Test Loss: 0.1744
+
+Model Info:
+- Architecture: DNANet with Dense Nested Attention
+- Input Size: 256x256
+- Output: Binary segmentation mask
